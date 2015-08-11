@@ -20,17 +20,18 @@ Amazon Linux Spearmint Server Setup Instruction:
 9. sudo ./mongod --fork --logpath /var/log/mongod
 
 10. Use Python 2.7 for Apache mod_wsgi in Amazon Linux:
-wget https://modwsgi.googlecode.com/files/mod_wsgi-3.4.tar.gz
-tar xvzf mod_wsgi-3.4.tar.gz
-cd mod_wsgi-3.4
-./configure --with-python=/usr/bin/python
-sudo make install
 
-git clone https://github.com/grisha/mod_python.git
-cd mod_python
-./configure --with-python=/usr/bin/python
-make
-sudo make install
+    wget https://modwsgi.googlecode.com/files/mod_wsgi-3.4.tar.gz
+    tar xvzf mod_wsgi-3.4.tar.gz
+    cd mod_wsgi-3.4
+    ./configure --with-python=/usr/bin/python
+    sudo make install
+
+    git clone https://github.com/grisha/mod_python.git
+    cd mod_python
+    ./configure --with-python=/usr/bin/python
+    make
+    sudo make install
 
 11. sudo pip install git+http://github.com/acil-bwh/Spearmint.git@develop
 
