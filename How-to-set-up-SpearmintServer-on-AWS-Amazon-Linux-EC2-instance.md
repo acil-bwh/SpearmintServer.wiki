@@ -16,7 +16,7 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 8. install mongodb (http://docs.mongodb.org/manual/administration/install-on-linux):
    
-8.1 Create a /etc/yum.repos.d/mongodb-org-3.0.repo file with content:
+  * Create a /etc/yum.repos.d/mongodb-org-3.0.repo file with content:
    ```
    [mongodb-org-3.0]
    name=MongoDB Repository
@@ -24,7 +24,7 @@ Amazon Linux Spearmint Server Setup Instruction:
    gpgcheck=0
    enabled=1
    ```
-8.2 sudo yum install -y mongodb-org
+  * sudo yum install -y mongodb-org
 
 9. sudo ./mongod --fork --logpath /var/log/mongod
 
