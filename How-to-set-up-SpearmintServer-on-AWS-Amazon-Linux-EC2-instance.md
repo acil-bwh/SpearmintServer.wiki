@@ -14,12 +14,21 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 7. sudo pip install numpy scipy pymongo
 
-8. install mongoldb following instruction:
-   http://docs.mongodb.org/manual/administration/install-on-linux/
+8. install mongodb (http://docs.mongodb.org/manual/administration/install-on-linux):
+   
+8.1 Create a /etc/yum.repos.d/mongodb-org-3.0.repo file with content:
+   ```
+   [mongodb-org-3.0]
+   name=MongoDB Repository
+   baseurl=https://repo.mongodb.org/yum/amazon/2013.03/mongodb-org/3.0/x86_64/
+   gpgcheck=0
+   enabled=1
+   ```
+8.2 sudo yum install -y mongodb-org
 
 9. sudo ./mongod --fork --logpath /var/log/mongod
 
-10. Use Python 2.7 for Apache mod_wsgi in Amazon Linux:
+10. install Apache mod_wsgi for Python 2.7 in Amazon Linux:
     ```
     wget https://modwsgi.googlecode.com/files/mod_wsgi-3.4.tar.gz
     tar xvzf mod_wsgi-3.4.tar.gz
