@@ -58,7 +58,7 @@ Amazon Linux Spearmint Server Setup Instruction:
 
     Alias /static/admin/ /usr/local/lib/python2.7/site-packages/django/contrib/admin/static/admin/
     Alias /media/admin/ /usr/local/lib/python2.7/site-packages/django/contrib/admin/static/admin/
-    Alias /static/ /usr/local/lib/python2.7/site-packages/Spearmint/app/static/
+    Alias /static/ /usr/local/lib/python2.7/site-packages/SpearmintServer/app/static/
 
     <Directory /usr/local/lib/python2.7/site-packages/SpearmintServer>
     <Files wsgi.py>
