@@ -50,7 +50,7 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 14. modify /etc/httpd/conf/httpd.conf to add WSGI section
     ```
-    SGIPassAuthorization On
+    WSGIPassAuthorization On
     WSGIApplicationGroup %{GLOBAL}
 
     WSGIScriptAlias / /usr/local/lib/python2.7/site-packages/SpearmintServer/wsgi.py
