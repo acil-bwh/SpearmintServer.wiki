@@ -41,6 +41,24 @@ Amazon Linux Spearmint Server Setup Instruction:
 13. create secrets.json in SpearmintServer installation directory
 
 14. modify /etc/httpd/conf/httpd.conf to add WSGI section
+    ```
+    SGIPassAuthorization On
+    WSGIApplicationGroup %{GLOBAL}
+
+    WSGIScriptAlias / /usr/local/lib/python2.7/site-packages/SpearmintServer/wsgi.py
+    WSGIPythonPath /usr/local/lib/python2.7/site-packages
+
+    Alias /static/admin/ /usr/local/lib/python2.7/site-packages/django/contrib/admin/static/admin/
+    Alias /media/admin/ /usr/local/lib/python2.7/site-packages/django/contrib/admin/static/admin/
+    Alias /static/ /usr/local/lib/python2.7/site-packages/Spearmint/app/static/
+
+    <Directory /usr/local/lib/python2.7/site-packages/SpearmintServer>
+    <Files wsgi.py>
+    Order deny,allow
+    Allow from all
+    </Files>
+    </Directory>
+    ```
 
 15. sudo service httpd start
 
