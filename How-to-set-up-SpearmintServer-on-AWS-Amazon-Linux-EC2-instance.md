@@ -48,12 +48,6 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 13. create secrets.json in SpearmintServer installation directory (/usr/local/lib/python2.7/site-packages/SpearmintServer)
 
-````
-{
-    "SECRET_KEY": "8*89z+$nst9&m7hlz_adbj1+j29w_zzv0&f*a6-7(o5hd8gqjs",
-    "DATABASE_PASSWORD": "acil-pwd"
-}
-```
 14. modify /etc/httpd/conf/httpd.conf to add WSGI section
     ```
     WSGIPassAuthorization On
