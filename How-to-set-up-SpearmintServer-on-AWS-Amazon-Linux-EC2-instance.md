@@ -46,7 +46,7 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 12. sudo pip install git+http://github.com/acil-bwh/SpearmintServer.git
 
-13. create secrets.json in SpearmintServer installation directory
+13. create secrets.json in SpearmintServer installation directory (/usr/local/lib/python2.7/site-packages/SpearmintServer)
 
 ````
 {
