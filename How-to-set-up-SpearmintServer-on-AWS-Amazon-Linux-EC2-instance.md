@@ -85,4 +85,7 @@ NOTE: Make sure that secret.json with the DB password is copied under SpearmintS
 
 15. sudo service httpd start
 
+16. Configure services to start by default
+* sudo chkconfig httpd on
+* sudo chkconfig mysqld on
 16. go to: http://ec2-xx-xx-xx-xxx.us-west-2.compute.amazonaws.com/app/
