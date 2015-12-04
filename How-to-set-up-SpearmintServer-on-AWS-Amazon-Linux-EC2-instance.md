@@ -27,9 +27,9 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 NOTE: Make sure that secret.json with the DB password is copied under SpearmintServer/SpearmintServer/
 
-7. sudo pip install numpy scipy pymongo
+8. sudo pip install numpy scipy pymongo
 
-8. install and run mongodb (http://docs.mongodb.org/manual/administration/install-on-linux):
+9. install and run mongodb (http://docs.mongodb.org/manual/administration/install-on-linux):
    
   * Create a /etc/yum.repos.d/mongodb-org-3.0.repo file with content:
    ```
