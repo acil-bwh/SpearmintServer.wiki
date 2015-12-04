@@ -10,7 +10,15 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 5. sudo yum -y install atlas atlas-devel blas lapack 
 
-6. sudo yum -y install httpd httpd-devel mod_wsgi python-pip python-devel mysql-devel 
+6. sudo yum -y install httpd httpd-devel mod_wsgi python-pip python-devel mysql-devel mysql-server
+
+7. Launch mysql server and create spmint table
+
+''sudo service mysqld start
+sudo mysql -u root -p -e "CREATE DATABASE spearmintdb;"
+sudo mysql -u root -p -e "CREATE USER 'acil-user2' IDENTIFIED BY 'acil-pwd'
+sudo mysql -u root -p -e "GRANT ALL ON spearmintdb.* TO 'acil-user'" ''
+
 
 7. sudo pip install numpy scipy pymongo
 
