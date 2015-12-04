@@ -12,13 +12,20 @@ Amazon Linux Spearmint Server Setup Instruction:
 
 6. sudo yum -y install httpd httpd-devel mod_wsgi python-pip python-devel mysql-devel mysql-server
 
-7. Launch mysql server and create spmint table
+7. Launch mysql server and create the user and database
 
-''sudo service mysqld start
+7.1 Database setup
+sudo service mysqld start
 sudo mysql -u root -p -e "CREATE DATABASE spearmintdb;"
-sudo mysql -u root -p -e "CREATE USER 'acil-user2' IDENTIFIED BY 'acil-pwd'
-sudo mysql -u root -p -e "GRANT ALL ON spearmintdb.* TO 'acil-user'" ''
+sudo mysql -u root -p -e "CREATE USER 'acil-user' IDENTIFIED BY 'acil-pwd'
+sudo mysql -u root -p -e "GRANT ALL PRIVILEGES ON spearmintdb.* TO 'acil-user'@localhost IDENTIFIED BY 'acil-pwd';FLUSH PRIVILEGES"
 
+7.2 Django Database migration
+git clone https://github.com/acil-bwh/SpearmintServer.git
+cd SpearmintServer/
+sudo python manage.py migrate
+
+NOTE: Make sure that secret.json with the DB password is copied under SpearmintServer/SpearmintServer/
 
 7. sudo pip install numpy scipy pymongo
 
