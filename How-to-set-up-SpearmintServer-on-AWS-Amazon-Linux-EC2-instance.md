@@ -41,7 +41,8 @@ NOTE: Make sure that secret.json with the DB password is copied under SpearmintS
    ```
   * sudo yum install -y mongodb-org
   * sudo mkdir /data && sudo mkdir /data/db
-  * sudo mongod --fork --dbpath /data/db --logpath /var/log/mongod
+  * sudo mongod --fork --dbpath /data/db --logpath /var/log/mongod --bind_ip 0.0.0.0
+Note: --bind_ip 0.0.0.0 allows connections from any IP to the mongodb 
 
 10. install Apache mod_wsgi for Python 2.7 in Amazon Linux:
     ```
